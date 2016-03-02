@@ -8,14 +8,14 @@ This post about writing with Markdown is written with Markdown.
     - a dash `-` to indicate a bulleted list, an indented dash `    -` to do sublists
     - inline code blocks can be created by wrapping things with with backticks ``` ` ```
     
-1) Numbered and
+1. Numbered
 
-A) lettered lists are also available
+1. lists are also available
     
-1) The 
+1. The 
     
-2) actual 
+2. actual 
     
-1) numbers 
+1. numbers 
     
-20) you use don't matter much
+20. you use don't matter much

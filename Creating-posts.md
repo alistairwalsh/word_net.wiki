@@ -19,3 +19,13 @@ This post about writing with Markdown is written with Markdown.
 1. numbers 
     
 20. you use don't matter much
+
+Quick links can be made by wrapping a url in angled brackets <divide5@gmail.com>
+
+Or an alias for a link can be made by a combination of square brackets and parentheses
+
+[Markdown Cheat Sheet](https://guides.github.com/features/mastering-markdown/) 
+
+Images are similar but require an exclamation mark before the square brackets
+
+![Stop hitting yourself ](http://i.imgur.com/uk2uq.jpg)

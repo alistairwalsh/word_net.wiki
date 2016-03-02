@@ -7,7 +7,7 @@ This post about writing with Markdown is written with Markdown.
 ---------------
 ##Lists
 
-- You will find the "markup symbols/characters" very intuitive for example
+- You will find the markup symbols/characters very intuitive for example
     - a dash `-` to indicate a bulleted list, an indented dash `    -` to do sublists
     - inline code blocks can be created by wrapping things with with backticks ``` ` ```
     

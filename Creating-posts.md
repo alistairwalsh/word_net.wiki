@@ -38,8 +38,7 @@ Or an alias for a link can be made by a combination of square brackets and paren
 
 Images are similar but require an exclamation mark before the square brackets
 
-![Stop hitting yourself ](http://i.imgur.com/uk2uq.jpg){:height="36px" width="36px"}.
-
+![Stop hitting yourself ](http://i.imgur.com/uk2uq.jpg =100x100)
 -------------
 ## Syntax highlighting
 

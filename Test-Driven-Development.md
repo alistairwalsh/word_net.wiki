@@ -8,4 +8,8 @@ See [this video ](https://player.oreilly.com/videos/9781491910474) for a great e
 
 - The code to perform the task is then added until the test passes.
 
+###Examples of tests in Python
+
+[Tests](http://python-3-patterns-idioms-test.readthedocs.org/en/latest/UnitTesting.html)
+
 

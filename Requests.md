@@ -1,0 +1,1 @@
+Requests is a Python library for getting information from URL's
